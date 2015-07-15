@@ -26,4 +26,8 @@ http://semantic-ui.com/introduction/integrations.html
 A CSS framework used for layout and components with make UI/UX simpler, semantic, pretty, and clean.
 
 
+**Video for this section**
+
+https://www.youtube.com/watch?v=B0qSEI9GXow
+
 Proceed to [Tutorial #2](https://github.com/funkytaco/geninfocus/wiki/Tutorial-%232\)-Creating-a-new-URI-route-and-the-associated-template-&-controller-files)
