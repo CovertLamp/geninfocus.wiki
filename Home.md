@@ -1,5 +1,6 @@
 Welcome to the geninfocus wiki!
 
+7/13/15
 A group of us gathered on Monday; July 13, 2015 at Code for Atlanta and discussed the needs of Generations In Focus for their after school program.  http://www.generationinfocus.com
 
 We talked about 4-5 areas of need:
@@ -26,5 +27,5 @@ In progress:
 * Getting the team the spreadsheet of courses and dates (Tiffany)
 * Github setup and skeleton Angular code (Louis)
 
-v0.1:
+v0.1 (7/20/15):
 * First push to http://geninfocus.meteor.com/ includes Google Form
