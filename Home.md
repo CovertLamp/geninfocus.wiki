@@ -25,3 +25,6 @@ In progress:
 * Google form and spreadsheet (Mike)
 * Getting the team the spreadsheet of courses and dates (Tiffany)
 * Github setup and skeleton Angular code (Louis)
+
+v0.1:
+* First push to http://geninfocus.meteor.com/ includes Google Form
