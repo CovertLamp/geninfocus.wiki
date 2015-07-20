@@ -8,7 +8,7 @@
 
 **Run Meteor locally for development**
 
-If you don't have Meteor installed, visit http://meteorjs.com
+If you don't have Meteor installed, visit https://www.meteor.com 
 `meteor`
 
 **Develop locally on a full stack!**
