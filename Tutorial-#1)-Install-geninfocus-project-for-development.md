@@ -9,6 +9,9 @@
 **Run Meteor locally for development**
 
 If you don't have Meteor installed, visit https://www.meteor.com 
+
+run the meteor command:
+
 `meteor`
 
 **Develop locally on a full stack!**
