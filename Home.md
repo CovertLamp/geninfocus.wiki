@@ -2,7 +2,7 @@
 
 # Communication
 
-Get an invitation to our place at http://slack.codeforamerica.org 
+Get an invitation to our place at http://slack.codeforamerica.org   This is our primary means of communication between meet-ups.
 
 # Project documents
 * [Generation InFocus Roadmap](https://docs.google.com/spreadsheets/d/1CShzIZtfXDAJIipCfVtzRrJPCobEM9hMLTVKplG-Cgo/edit#gid=742845566) - Our first stab at breaking down and assigning tasks by role against a series of software versions.
