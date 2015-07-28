@@ -1,5 +1,9 @@
 # Welcome to the geninfocus wiki!
 
+# Communication
+
+Get an invitation to our place at http://slack.codeforamerica.org 
+
 # Project documents
 * [Generation InFocus Roadmap](https://docs.google.com/spreadsheets/d/1CShzIZtfXDAJIipCfVtzRrJPCobEM9hMLTVKplG-Cgo/edit#gid=742845566) - Our first stab at breaking down and assigning tasks by role against a series of software versions.
 
