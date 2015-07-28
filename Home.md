@@ -1,11 +1,11 @@
-Welcome to the geninfocus wiki!
+# Welcome to the geninfocus wiki!
 
 # Project documents
-[Generation InFocus Roadmap](https://docs.google.com/spreadsheets/d/1CShzIZtfXDAJIipCfVtzRrJPCobEM9hMLTVKplG-Cgo/edit#gid=742845566) - Our first stab at breaking down and assigning tasks by role against a series of software versions.
+* [Generation InFocus Roadmap](https://docs.google.com/spreadsheets/d/1CShzIZtfXDAJIipCfVtzRrJPCobEM9hMLTVKplG-Cgo/edit#gid=742845566) - Our first stab at breaking down and assigning tasks by role against a series of software versions.
 
-[Technical architecture / Developers guide](https://slack-files.com/files-pri-safe/T048Y4BRV-F07U97TCK/project_overview_v0.1.pdf?c=1438117251-277e5cf57d1e5b140831b397be4bc90b4651e703)
+* [Technical architecture / Developers guide](https://slack-files.com/files-pri-safe/T048Y4BRV-F07U97TCK/project_overview_v0.1.pdf?c=1438117251-277e5cf57d1e5b140831b397be4bc90b4651e703)
 
-Developer Tutorials
+# Developer Tutorials
 * https://github.com/funkytaco/geninfocus/wiki/Tutorial-%231)-Install-geninfocus-project-for-development
 * https://github.com/funkytaco/geninfocus/wiki/Tutorial-%232)-Creating-a-new-URI-route-and-the-associated-template-&-controller-files
 
