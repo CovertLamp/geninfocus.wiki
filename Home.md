@@ -27,5 +27,6 @@ In progress:
 * Getting the team the spreadsheet of courses and dates (Tiffany)
 * Github setup and skeleton Angular code (Louis)
 
-v0.1 (7/20/15):
-* First push to http://geninfocus.meteor.com/ includes Google Form
+# Activity Log
+* [[20150715 First meeting]]
+* 20150720 First code release.  v0.1 / First push to http://geninfocus.meteor.com/ includes Google Form
