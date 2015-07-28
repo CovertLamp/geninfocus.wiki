@@ -14,7 +14,7 @@ Get an invitation to our place at http://slack.codeforamerica.org   This is our 
 * https://github.com/funkytaco/geninfocus/wiki/Tutorial-%232)-Creating-a-new-URI-route-and-the-associated-template-&-controller-files
 
 # Product URLS
-* [Existing website](www.generationsinfocus.com)
+* [Existing website](www.generationinfocus.com)
 * [Current development prototype](http://geninfocus.meteor.com)
 
 # Activity Log
