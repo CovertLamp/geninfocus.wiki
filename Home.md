@@ -9,6 +9,9 @@
 * https://github.com/funkytaco/geninfocus/wiki/Tutorial-%231)-Install-geninfocus-project-for-development
 * https://github.com/funkytaco/geninfocus/wiki/Tutorial-%232)-Creating-a-new-URI-route-and-the-associated-template-&-controller-files
 
+# Product URLS
+* [Existing website](www.generationsinfocus.com)
+* [Current development prototype](http://geninfocus.meteor.com)
 
 # Activity Log
 * [[20150715 First meeting]]
