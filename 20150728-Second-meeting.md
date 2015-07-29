@@ -10,3 +10,5 @@
 # Breakout discussions
 * Possibly have a meetup / working session at the Generation In Focus office.
 
+TODO:
+* Create tasks in spreadsheet to cover things discussed and that need to assigned / tracked. (Darrell)
