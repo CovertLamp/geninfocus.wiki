@@ -18,5 +18,6 @@ Get an invitation to our place at http://slack.codeforamerica.org   This is our 
 * [Current development prototype](http://geninfocus.meteor.com)
 
 # Activity Log
+* [[20150728 Second meeting]]
 * [[20150715 First meeting]]
 * 20150720 First code release.  v0.1 / First push to http://geninfocus.meteor.com/ includes Google Form
