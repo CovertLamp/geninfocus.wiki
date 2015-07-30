@@ -8,4 +8,4 @@ This video should help explain the concept better.
 
 https://www.youtube.com/watch?v=NPf2-R50mr8
 
-[![Committing your code to a Task branch](http://img.youtube.com/vi/R50mr8/0.jpg)](http://www.youtube.com/watch?v=R50mr8)
+[![Committing your code to a Task branch](http://img.youtube.com/vi/NPf2-R50mr8/0.jpg)](http://www.youtube.com/watch?v=NPf2-R50mr8)
