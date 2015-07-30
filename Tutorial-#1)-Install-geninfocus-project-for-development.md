@@ -7,6 +7,7 @@
 `cd geninfocus/`
 
 **Checkout the v0.2 branch**
+
 `git checkout v0.2`
 
 **install packages**
