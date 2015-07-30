@@ -6,31 +6,21 @@
 
 `cd geninfocus/`
 
-**Run Meteor locally for development**
+** Checkout the v0.2 branch **
+`git checkout v0.2`
 
-If you don't have Meteor installed, visit https://www.meteor.com 
+** NPM install packages **
 
-run the meteor command:
+`npm install`
 
-`meteor`
+The post install will take care of Bower.
 
-**Develop locally on a full stack!**
+** Start local dev server **
 
-Visit `http://localhost:3000/` for local development.
+`gulp`
 
-**About MeteorJS**
+The web server will start on port 3000.
 
-Meteor includes a web server, database (MongoDB) and packages that help speed up development.
+**Troubleshooting**
 
-**About Semantic UI**
-
-http://semantic-ui.com/introduction/integrations.html
-
-A CSS framework used for layout and components with make UI/UX simpler, semantic, pretty, and clean.
-
-
-**Video for this section**
-
-https://www.youtube.com/watch?v=B0qSEI9GXow
-
-Proceed to [Tutorial #2](https://github.com/funkytaco/geninfocus/wiki/Tutorial-%232\)-Creating-a-new-URI-route-and-the-associated-template-&-controller-files)
+Please read the [README.md](https://github.com/funkytaco/geninfocus/blob/master/README.md) for troubleshooting.
