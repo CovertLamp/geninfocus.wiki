@@ -6,16 +6,16 @@
 
 `cd geninfocus/`
 
-** Checkout the v0.2 branch **
+**Checkout the v0.2 branch**
 `git checkout v0.2`
 
-** NPM install packages **
+**install packages**
 
 `npm install`
 
 The post install will take care of Bower.
 
-** Start local dev server **
+**Start local dev server**
 
 `gulp`
 
