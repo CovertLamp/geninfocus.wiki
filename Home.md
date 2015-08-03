@@ -28,7 +28,7 @@ Get an invitation to our place at http://slack.codeforamerica.org   This is our 
     * https://angularjs.org
     * https://www.google.com/search?client=safari&rls=en&q=node.js&ie=UTF-8&oe=UTF-8
 
-The mean stack can be compared and contrasted to the more established LAMP stack.
+    The mean stack can be compared and contrasted to the more established LAMP stack.
 
 * [MEAN.io](http://mean.io/)  is one of several community projects to bundle together the components of a MEAN stack.   
 
