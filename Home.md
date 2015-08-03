@@ -23,10 +23,10 @@ Get an invitation to our place at http://slack.codeforamerica.org   This is our 
 
 * MEAN stack- An acronym for a software development stack comprised of MongoDB (database), ExpressJS (web application framework -- server side), AngularJS (client side framework), NodeJS (server side application framework -- sits under ExpressJS).    
 
-** https://www.mongodb.com
-** http://expressjs.com
-** https://angularjs.org
-** https://www.google.com/search?client=safari&rls=en&q=node.js&ie=UTF-8&oe=UTF-8
+    * https://www.mongodb.com
+    * http://expressjs.com
+    * https://angularjs.org
+    * https://www.google.com/search?client=safari&rls=en&q=node.js&ie=UTF-8&oe=UTF-8
 
 The mean stack can be compared and contrasted to the more established LAMP stack.
 
