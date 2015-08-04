@@ -13,7 +13,7 @@ a class roster.
 
 ## Why are we building something new?
 
-While existing open source Learning Management Systems exists, we are unware of open source course registration systems.
+While existing open source Learning Management Systems exists, we are unware of open source course _registration_ systems.
 
 ## Why not just use a form builder like google forms, or any number of form creation tools?
 
