@@ -2,9 +2,7 @@ Provide tools to help Generation in Focus with their stated ultimate goal of usi
 
 The envisioned platform includes course registration, course catalog, class rosters, learner performance tracking, and course payments.
 
-# Phase One
-
-Course registration.
+# Phase One: Course registration.
 
 This is essentially a form submission where we ask for a lot of information, store it in a database, and produce
 a class roster.
@@ -22,7 +20,6 @@ While that would be a very practical way of handling course registration there i
 ## Why not use Moodle, or Canvas or any of the other open source LMS applications?
 
 While several of those have fine reputations they only provide the LMS, they do not provide the catalog or registration.  (You may correct us if you know differently).
-
 
 
 
