@@ -17,6 +17,18 @@ and..
 
 We will provide integration with the existing site simply by hard coding a link to the form form the web page that is manually created by Gi staff.
 
+# Success criteria
+
+For the MVP we will be happy if one course uses our solution successfully with 28 or 30 people signing up online without issues
+
+and..
+
+We end up with a database of the course registration
+
+and..
+
+We generate a class roster so the section instructor has access to all the registration information for their students.
+
 # Our rationale
 
 ## Why are we building something new?
