@@ -7,7 +7,6 @@ Get an invitation to our place at http://slack.codeforamerica.org   This is our 
 # Project documents
 * [Generation InFocus Roadmap](https://docs.google.com/spreadsheets/d/1CShzIZtfXDAJIipCfVtzRrJPCobEM9hMLTVKplG-Cgo/edit#gid=742845566) - Our first stab at breaking down and assigning tasks by role against a series of software versions.
 
-* [Technical architecture / Developers guide](https://slack-files.com/files-pri-safe/T048Y4BRV-F07U97TCK/project_overview_v0.1.pdf?c=1438117251-277e5cf57d1e5b140831b397be4bc90b4651e703)
 
 # Developer Tutorials
 * https://github.com/funkytaco/geninfocus/wiki/Tutorial-%231)-Install-geninfocus-project-for-development
