@@ -19,7 +19,9 @@ We will provide integration with the existing site simply by hard coding a link 
 
 # Success criteria
 
-For the MVP we will be happy if one course uses our solution successfully with 28 or 30 people signing up online without issues
+For the MVP we will be happy if one course uses our solution successfully with 28 or 30 people signing up online without issues.  
+
+Registration for the Minecraft course will have opened on time Aug 10th.
 
 and..
 
