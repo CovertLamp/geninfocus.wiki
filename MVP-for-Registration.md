@@ -13,6 +13,10 @@ and...
 
 We need something to tell us what _section_ of the course they want so we can produce one class roster per each section.
 
+and..
+
+We will provide integration with the existing site simply by hard coding a link to the form form the web page that is manually created by Gi staff.
+
 # Our rationale
 
 ## Why are we building something new?
