@@ -5,7 +5,7 @@
 Get an invitation to our place at http://slack.codeforamerica.org   This is our primary means of communication between meet-ups.  Once you are in the slack you will find us in the #generationinfocus channel
 
 # Project documents
-* [Product Vision]
+* [[Product Vision]]
 * [Generation InFocus Roadmap](https://docs.google.com/spreadsheets/d/1CShzIZtfXDAJIipCfVtzRrJPCobEM9hMLTVKplG-Cgo/edit#gid=742845566) - Our first stab at breaking down and assigning tasks by role against a series of software versions.
 
 
