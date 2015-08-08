@@ -8,7 +8,8 @@ In your packages/custom/`registration`/app.js:
 
 Inside of your `Registration.register(...);`
 
-/\*\* You do this instead of including/requiring \*\*/
+>You do this instead of including/requiring
+
     Registration.aggregateAsset('js', '../lib/api-check/dist/api-check.js', {weight: 1});
     Registration.aggregateAsset('js', '../lib/angular-formly/dist/formly.js', {weight:2});
     Registration.aggregateAsset('js', '../lib/angular-formly-templates-bootstrap/dist/angular-formly-templates-bootstrap.js', {weight:3});
