@@ -15,7 +15,7 @@ Inside of your `Registration.register(...);`
     Registration.aggregateAsset('js', '../lib/angular-formly-templates-bootstrap/dist/angular-formly-templates-bootstrap.js', {weight:3});
 
 
-And in your controller, include it like you normally would do for Angular 1:
+And in your controller, include it (e.g. ***formly***, ***formlyBootstrap***) like you normally would do for Angular 1:
 
         angular.module('mean.registration').controller('RegistrationController', ['$scope', 'Global', 'Registration', 'formly', 'formlyBootstrap',
             function($scope, Global, Registration, formly, formlyBootstrap) {
