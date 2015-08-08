@@ -17,8 +17,8 @@ Inside of your `Registration.register(...);`
 
 And in your controller, include it like you normally would do for Angular 1:
 
-    angular.module('mean.registration').controller('RegistrationController', ['$scope', 'Global', 'Registration', '***formly***', '***formlyBootstrap***',
-        function($scope, Global, Registration, ***formly***, ***formlyBootstrap***) {
-    ...
-      }
-    ]);
+        angular.module('mean.registration').controller('RegistrationController', ['$scope', 'Global', 'Registration', 'formly', 'formlyBootstrap',
+            function($scope, Global, Registration, formly, formlyBootstrap) {
+        ...
+          }
+        ]);
