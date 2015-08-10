@@ -18,7 +18,7 @@ Get an invitation to our place at http://slack.codeforamerica.org   This is our 
 * [Existing website](http://www.generationinfocus.com)
 * [First rapid prototype](https://docs.google.com/forms/d/1j2OxpssnqaH_YxeWgz4JPDF2FRkUezFn5tH8jY_uPx0/viewform)  DO NOT PUT REAL DATA HERE AS THERE IS NO SECURITY.   Use this for software design reference only.
 * [First development prototype](http://geninfocus.meteor.com) v0.1 -- (deprecated, but around for reference)
-* [Current development prototype](http://104.131.42.223) v0.2 -- our home at Digital Ocean
+* [Current development prototype](http://104.131.42.223:3000) v0.2 -- our home at Digital Ocean
 
 # Glossary (of things people have asked about)
 
