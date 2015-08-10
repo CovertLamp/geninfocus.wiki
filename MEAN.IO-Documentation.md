@@ -1,3 +1,9 @@
+### MEAN.IO
+
+If you have not already, you might want to start with the [documentation from the Mean.io project.](http://mean.io)
+
+After that, the tips below from our own project team will make more sense..
+
 ###How to add a Bower package to your custom "MEAN" package.
 
 cd packages/custom/`registration` (where `registration` is your custom MEAN.IO package created via CLI).
